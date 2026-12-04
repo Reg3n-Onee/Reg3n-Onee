@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 462" width="900" height="462">
+  <defs>
+    <style>
+      .m{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+      .s{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+      .row{opacity:0;animation:in .5s ease-out forwards}
+      @keyframes in{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:translateX(0)}}
+      .q{opacity:0;animation:show .01s forwards}
+      @keyframes show{to{opacity:1}}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="900" height="462" rx="18" fill="#0b1220"/>
+  <rect x="1" y="1" width="898" height="460" rx="17" fill="none" stroke="#24304f"/>
+  <circle cx="28" cy="26" r="5" fill="#f87171"/><circle cx="46" cy="26" r="5" fill="#fbbf24"/><circle cx="64" cy="26" r="5" fill="#34d399"/>
+  <text x="86" y="31" class="m" font-size="13" fill="#64748b">psql — brian@toolbox</text>
+  <g class="q" style="animation-delay:.1s"><text x="30" y="70" class="m" font-size="15"><tspan fill="#64748b">brian=# </tspan><tspan fill="#f472b6">SELECT</tspan><tspan fill="#e2e8f0"> category, tools</tspan></text></g>
+  <g class="q" style="animation-delay:.4s"><text x="30" y="94" class="m" font-size="15"><tspan fill="#64748b">brian-# </tspan><tspan fill="#f472b6">FROM</tspan><tspan fill="#e2e8f0">   brian.</tspan><tspan fill="#22d3ee">toolbox</tspan></text></g>
+  <g class="q" style="animation-delay:.7s"><text x="30" y="118" class="m" font-size="15"><tspan fill="#64748b">brian-# </tspan><tspan fill="#f472b6">ORDER BY</tspan><tspan fill="#e2e8f0"> category;</tspan></text></g>
+  <g class="q" style="animation-delay:1s">
+    <text x="40" y="156" class="m" font-size="12" letter-spacing="1.5" fill="#64748b">CATEGORY</text>
+    <text x="250" y="156" class="m" font-size="12" letter-spacing="1.5" fill="#64748b">TOOLS</text>
+    <line x1="30" y1="166" x2="870" y2="166" stroke="#24304f"/>
+  </g>
+  <g class="row" style="animation-delay:1.10s"><rect x="30" y="173" width="840" height="26" rx="6" fill="#0f1729"/><circle cx="46" cy="186" r="4" fill="#60a5fa"/><text x="58" y="192" class="m" font-size="14" fill="#60a5fa">backend</text><text x="250" y="192" class="s" font-size="14.5" fill="#e2e8f0">FastAPI · Firebase</text></g>
+  <g class="row" style="animation-delay:1.22s"><rect x="30" y="203" width="840" height="26" rx="6" fill="#0b1220"/><circle cx="46" cy="216" r="4" fill="#f472b6"/><text x="58" y="222" class="m" font-size="14" fill="#f472b6">cloud &amp; ops</text><text x="250" y="222" class="s" font-size="14.5" fill="#e2e8f0">AWS · Docker · Kubernetes · Git</text></g>
+  <g class="row" style="animation-delay:1.34s"><rect x="30" y="233" width="840" height="26" rx="6" fill="#0f1729"/><circle cx="46" cy="246" r="4" fill="#22d3ee"/><text x="58" y="252" class="m" font-size="14" fill="#22d3ee">data</text><text x="250" y="252" class="s" font-size="14.5" fill="#e2e8f0">Pandas · NumPy · statistics · data visualisation</text></g>
+  <g class="row" style="animation-delay:1.46s"><rect x="30" y="263" width="840" height="26" rx="6" fill="#0b1220"/><circle cx="46" cy="276" r="4" fill="#818cf8"/><text x="58" y="282" class="m" font-size="14" fill="#818cf8">databases</text><text x="250" y="282" class="s" font-size="14.5" fill="#e2e8f0">PostgreSQL · MySQL · SQLite · MongoDB</text></g>
+  <g class="row" style="animation-delay:1.58s"><rect x="30" y="293" width="840" height="26" rx="6" fill="#0f1729"/><circle cx="46" cy="306" r="4" fill="#fbbf24"/><text x="58" y="312" class="m" font-size="14" fill="#fbbf24">hardware</text><text x="250" y="312" class="s" font-size="14.5" fill="#e2e8f0">Arduino · ESP8266</text></g>
+  <g class="row" style="animation-delay:1.70s"><rect x="30" y="323" width="840" height="26" rx="6" fill="#0b1220"/><circle cx="46" cy="336" r="4" fill="#34d399"/><text x="58" y="342" class="m" font-size="14" fill="#34d399">languages</text><text x="250" y="342" class="s" font-size="14.5" fill="#e2e8f0">Python · SQL · JavaScript (React)</text></g>
+  <g class="row" style="animation-delay:1.82s"><rect x="30" y="353" width="840" height="26" rx="6" fill="#0f1729"/><circle cx="46" cy="366" r="4" fill="#a78bfa"/><text x="58" y="372" class="m" font-size="14" fill="#a78bfa">ml &amp; ai</text><text x="250" y="372" class="s" font-size="14.5" fill="#e2e8f0">TensorFlow · scikit-learn · NLP · LLM APIs · n8n</text></g>
+  <g class="q" style="animation-delay:2.04s"><text x="30" y="410" class="m" font-size="13" fill="#64748b">(7 rows)</text><text x="30" y="438" class="m" font-size="15" fill="#64748b">brian=# </text><rect class="cur" x="104" y="425" width="9" height="17" fill="#22d3ee"/></g>
+</svg>

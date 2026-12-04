@@ -24,24 +24,7 @@
 
 ### 🧰 Toolbox
 
-```sql
-SELECT category, tools
-FROM   brian.toolbox
-ORDER  BY daily_use DESC;
-```
-
-```text
- category        | tools
------------------+------------------------------------------------------
- languages       | Python, SQL, JavaScript (React)
- ml & ai         | TensorFlow, scikit-learn, NLP, LLM APIs, n8n
- data            | Pandas, NumPy, statistics, data visualisation
- databases       | PostgreSQL, MySQL, SQLite, MongoDB
- backend         | FastAPI, Firebase
- cloud & ops     | AWS, Docker, Kubernetes, Git
- hardware        | Arduino, ESP8266
-(7 rows)
-```
+<img src="assets/toolbox.svg" width="100%" alt="SQL query listing my toolbox: backend FastAPI and Firebase; cloud and ops AWS, Docker, Kubernetes, Git; data Pandas, NumPy, statistics, visualisation; databases PostgreSQL, MySQL, SQLite, MongoDB; hardware Arduino, ESP8266; languages Python, SQL, JavaScript; ML and AI TensorFlow, scikit-learn, NLP, LLM APIs, n8n"/>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,react,tensorflow,sklearn,fastapi,postgres,mysql,mongodb,aws,firebase,docker,kubernetes,git,arduino&perline=14" alt="Tech stack icons"/>
