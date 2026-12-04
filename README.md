@@ -50,8 +50,8 @@ ORDER  BY daily_use DESC;
 ### 📈 Live from GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Reg3n-Onee&show_icons=true&hide_border=true&bg_color=0b1220&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reg3n-Onee&layout=compact&hide_border=true&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1" alt="Top languages"/>
+  <img src="assets/stats.svg" width="49%" alt="GitHub stats"/>
+  <img src="assets/languages.svg" width="49%" alt="Top languages"/>
 </p>
 
 <details>

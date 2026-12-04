@@ -1,0 +1,35 @@
+name: Update GitHub stats cards
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - "scripts/build_stats.py"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: Reg3n-Onee
+        run: python scripts/build_stats.py
+      - name: Commit if changed
+        run: |
+          git config user.name "reg3n_onee"
+          git config user.email "64833917+Reg3n-Onee@users.noreply.github.com"
+          git add assets/stats.svg assets/languages.svg
+          git diff --cached --quiet || git commit -m "Refresh GitHub stats cards"
+          git push
