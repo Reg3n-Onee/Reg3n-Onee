@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 250" width="900" height="250">
+  <defs>
+    <linearGradient id="acc" gradientUnits="userSpaceOnUse" x1="110" y1="0" x2="790" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <style>
+      .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+      .sans{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+      .flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-14}}
+      .stage{font-family:'JetBrains Mono',Consolas,monospace;font-size:11px;letter-spacing:2px;font-weight:700}
+      .t{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;font-size:14.5px;font-weight:700;fill:#f1f5f9}
+      .d{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;font-size:12.5px;fill:#94a3b8}
+      .ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+      @keyframes ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.8);opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="900" height="250" rx="18" fill="#0b1220"/>
+  <rect x="1" y="1" width="898" height="248" rx="17" fill="none" stroke="#24304f"/>
+  <text x="30" y="34" class="mono" font-size="13" fill="#64748b">career.etl  ·  status=running</text>
+
+  <path id="p" d="M110 100 L790 100" fill="none"/>
+  <line x1="110" y1="100" x2="790" y2="100" stroke="#1e2a44" stroke-width="6" stroke-linecap="round"/>
+  <line x1="110" y1="100" x2="790" y2="100" stroke="url(#acc)" stroke-width="2.5" class="flow"/>
+
+  <circle r="5" fill="#22d3ee"><animateMotion dur="4s" repeatCount="indefinite"><mpath xlink:href="#p"/></animateMotion></circle>
+  <circle r="5" fill="#60a5fa"><animateMotion dur="4s" begin="1.33s" repeatCount="indefinite"><mpath xlink:href="#p"/></animateMotion></circle>
+  <circle r="5" fill="#a78bfa"><animateMotion dur="4s" begin="2.66s" repeatCount="indefinite"><mpath xlink:href="#p"/></animateMotion></circle>
+
+  <g>
+    <circle cx="110" cy="100" r="20" fill="#0f1a30" stroke="#22d3ee" stroke-width="2.5"/>
+    <text x="110" y="105.5" text-anchor="middle" class="mono" font-size="15" fill="#22d3ee">01</text>
+    <text x="110" y="66" text-anchor="middle" class="stage" fill="#22d3ee">EXTRACT</text>
+    <text x="110" y="148" text-anchor="middle" class="t">UOW · BSc CS</text>
+    <text x="110" y="170" text-anchor="middle" class="d">Australia 2022 · Dubai 2024</text>
+    <text x="110" y="189" text-anchor="middle" class="d">GPA 3.62 · Dean's List</text>
+  </g>
+
+  <g>
+    <circle cx="336" cy="100" r="20" fill="#0f1a30" stroke="#60a5fa" stroke-width="2.5"/>
+    <text x="336" y="105.5" text-anchor="middle" class="mono" font-size="15" fill="#60a5fa">02</text>
+    <text x="336" y="66" text-anchor="middle" class="stage" fill="#60a5fa">TRANSFORM</text>
+    <text x="336" y="148" text-anchor="middle" class="t">STEP IT · ORSERS</text>
+    <text x="336" y="170" text-anchor="middle" class="d">Python/IoT teacher, 3 emirates</text>
+    <text x="336" y="189" text-anchor="middle" class="d">PM intern · Agile · Firebase</text>
+  </g>
+
+  <g>
+    <circle cx="563" cy="100" r="20" fill="#0f1a30" stroke="#818cf8" stroke-width="2.5"/>
+    <text x="563" y="105.5" text-anchor="middle" class="mono" font-size="15" fill="#818cf8">03</text>
+    <text x="563" y="66" text-anchor="middle" class="stage" fill="#818cf8">LOAD</text>
+    <text x="563" y="148" text-anchor="middle" class="t">Coding Giants</text>
+    <text x="563" y="170" text-anchor="middle" class="d">Lead, Operations &amp; Academic</text>
+    <text x="563" y="189" text-anchor="middle" class="d">Python skill-gap analytics</text>
+  </g>
+
+  <g>
+    <circle cx="790" cy="100" r="20" fill="#a78bfa" class="ring"/>
+    <circle cx="790" cy="100" r="20" fill="#1a1535" stroke="#a78bfa" stroke-width="2.5"/>
+    <text x="790" y="105.5" text-anchor="middle" class="mono" font-size="15" fill="#a78bfa">04</text>
+    <text x="790" y="66" text-anchor="middle" class="stage" fill="#a78bfa">SERVE</text>
+    <text x="790" y="148" text-anchor="middle" class="t">Your team?</text>
+    <text x="790" y="170" text-anchor="middle" class="d">AI/ML · Data · Full-Stack</text>
+    <text x="790" y="189" text-anchor="middle" class="d">Dubai · remote or on-site</text>
+  </g>
+
+  <text x="870" y="230" text-anchor="end" class="mono" font-size="11" fill="#34d399">● pipeline healthy</text>
+</svg>
